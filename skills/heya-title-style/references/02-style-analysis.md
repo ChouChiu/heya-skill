@@ -3,47 +3,47 @@
 ## 元信息
 - 创作者：黑鸦
 - UID：3706929260006322
-- 样本数：229
-- 样本范围：2026-02-25 至 2026-11-25
+- 样本数：270
+- 样本范围：2026-04-04 至 2026-11-26
 - NLP：hanlp (tok, pos, ner)
-- 生成时间：2026-12-08T02:29:30.426Z
+- 生成时间：2026-12-08T23:44:30.475Z
 
 ## 核心统计
-- 平均标题长度：55.8 字
-- P75 / P90：66 / 75 字
-- 40 字以上占比：86.9%
-- 平均分句：4.2
-- 平均分隔符：3.97
-- 句末感叹号占比：36.2%
-- 实体覆盖率：98.7%
+- 平均标题长度：56.7 字
+- P75 / P90：66 / 74 字
+- 40 字以上占比：89.3%
+- 平均分句：4.3
+- 平均分隔符：4.15
+- 句末感叹号占比：33%
+- 实体覆盖率：98.9%
 
 ## 修辞信号
-- emotion_burst：210 条，91.7%
-- number_hook：200 条，87.3%
-- daily：106 条，46.3%
-- absurd_imagery：96 条，41.9%
-- multi_event：70 条，30.6%
-- contrast：11 条，4.8%
+- emotion_burst：252 条，93.3%
+- number_hook：235 条，87%
+- daily：145 条，53.7%
+- absurd_imagery：112 条，41.5%
+- multi_event：77 条，28.5%
+- contrast：18 条，6.7%
 
 ## 实体倾向
-- 品牌/产品：GPT、DeepSeek、Gemini、OpenAI、Claude、Fable、Anthropic、ChatGPT、Qwen、谷歌、腾讯、智谱、Grok、字节、Kimi、MiniMax、阿里、豆包、华为、Cursor、小米、百度、苹果、微软、Meta
-- 人物：OpenAI、奥特曼、马斯克、达里奥、谷歌、DeepSeek、黄仁勋、阶跃、小豆、星辰、阿里千、陈仓、谷歌云、哈利·波特、梁文峰、马斯克扎克伯格、特朗普、小微、杨植麟、扎克伯格
-- 组织：AI日报、Gemini、OpenAI、|、Google、腾讯、谷歌、Claude、Tibo、黑鸦、DeepSeek、华为、达里奥、AI晚报、开源、龙王、马斯克、AGI、Gemini 4、Harness
-- 模型版本：Gemini 4、GPT-5.6、GPT-6、GPT-6.2、MiniMax、Fable 5、Hy4、DeepSeek V4.1、Gemini 3.5 Pro、DeepSeek V4、K3、OpenCode、Opus 4.8、Opus 5、Step 5、V4、V4.1、Banana 2、Fable 5.1、Fable 5.2、Fable 5.5、Gemini 3.2、Gemini 3.5、Gemini 3.8 Flash、GLM-5.2、GLM-5.5、GPT 6、GPT-5.5、GPT-6.1、Grok 4.5
-- 英文实体：AI、DeepSeek、Gemini、OpenAI、Claude、Fable、Anthropic、ChatGPT、Flash、Google、Opus、Pro、GPT-5.6、Astra、Codex、Grok、Tibo、API、GPT、Sol、V4.1、GPT-6、GPT-6.2、Kimi、MiniMax、Mythos、V4、Agent、Antigravity、GLM
+- 品牌/产品：DeepSeek、GPT、OpenAI、Gemini、Claude、Fable、Anthropic、智谱、Grok、ChatGPT、Qwen、谷歌、腾讯、Kimi、MiniMax、阿里、豆包、字节、Cursor、华为、小米、百度、微软、Meta、xAI
+- 人物：OpenAI、奥特曼、马斯克、DeepSeek、达里奥、谷歌、黄仁勋、梁文峰、小豆、Altman、阿里、阿里千、陈仓、哈利·波特、阶跃、马斯克扎克伯格、纳德拉、纳斯达克、唐杰、特朗普
+- 组织：AI日报、Gemini、OpenAI、|、Google、Tibo、Claude、腾讯、谷歌、黑鸦、DeepSeek、马斯克、华为、达里奥、官宣、AI晚报、Cursor、白嫖党、开源、马斯克官宣
+- 模型版本：Gemini 4、GPT-5.6、MiniMax、GPT-6.2、DeepSeek V4、GPT-6、DeepSeek V4.1、Fable 5、Gemini 3.5 Pro、Hy4、DeepSeek-V4、GLM-5.3、GPT-5.5、K3、V4、Fable 5.1、OpenCode、Opus 4.8、Opus 5、Seedance 2.0、Step 5、V4.1、DeepSeek-V4-Flash-Vision-Exp、DeepSeek-V4-Pro、Fable 5.2、Fable 5.5、Gemini 3.2、Gemini 3.5、Gemini 3.8 Flash、GLM-5.2
+- 英文实体：AI、DeepSeek、OpenAI、Gemini、Claude、Fable、Pro、Anthropic、Codex、Flash、Google、Opus、API、ChatGPT、Grok、Tibo、Astra、GPT-5.6、V4、GPT、Kimi、MiniMax、V4.1、Antigravity、GLM、GPT-6.2、Harness、Mythos、Sol、GPT-6
 
 ## 词汇与短语
-- 高频 Token：OpenAI、DeepSeek、模型、引爆、发布、黑鸦、核弹、用户、疑似、硅谷、上线、重置、Claude、祭出、深夜、Anthropic、ChatGPT、Gemini 4、Google、Gemini、来袭、正式、……、泄露
-- 领域词：AI、AI日报、AI圈、模型、引爆、发布、泄露、开源、融资、国产、芯片、Token Plan、大模型、上市
-- 情绪词：核弹、地震、瘫坐、泄露、疯狂、突发、炸裂、沸腾、杀疯、震撼、裂开、雪崩、窒息、翻车、泄密、恐怖、重大
-- 二元短语：冷汗直流、深夜引爆、头皮发麻、后背发凉、核弹来袭、见证历史、腾讯混元、引爆硅谷、引爆AI 圈、正式发布、重磅炸弹、DeepSeek V4.1Flash、DeepSeekHarness、仿佛看到、接管世界、龙王归来、全线突围、吓出癫痫、眩晕瘫坐、Gemini 4Argon、海啸席卷、看到椅子爆炸、命运转折、模型发布、全面雪崩、全员颤抖、神秘模型、时代来临、系列模型、陷入瘫痪
-- 三元短语：仿佛看到椅子爆炸、冷汗直流奥特曼、深夜引爆硅谷、奥特曼眩晕瘫坐、达里奥冷汗直流、发布Codex重置、硅谷陷入恐慌、海啸席卷全球、阶跃Step 5Preview、接管世界倒计时、命运转折……、模型发布Codex、人类命运转折、算力海啸席卷、碳基文明终结、文明终结倒计时、陷入瘫痪……、移交军事法庭、直流奥特曼眩晕、Qwen 3.5系列模型、！！DSH负责人、……3月13日、0.3美元输入、0.5输入输出、0915版本围剿、1.5T巨兽 V9基模、10000同行全员、1000AgentPlan、100美元GLM 5.3、100亿正式砸下
-- 跨 Token 搭配：AI圈大地震、AI日报、AI圈沸腾、智谱突然发布核弹 GLM-5.2 引爆AI圈、头皮发麻、AI圈核弹雨来袭、AI圈裂开、AI圈炸裂、谷歌开源模型 Gemma 4 即将发布、【黑鸦】AI圈裂开、【黑鸦】Manus母公司引爆超5亿美元融资核弹、【黑鸦】OpenAI 发布 GPT-6 Cyber 网络、奥特曼眩晕瘫坐、多支团队合体引爆AI圈、风控大地震深夜引爆AI圈、华为92B开源血洗战场、华为国产纯血盘古模型2.0正式发布、腾讯混元 Hy3 正式版开源血洗全球、微信官方Agent“小微”深夜引爆AI圈大地震、用户后背发凉疯狂推测GLM新模型或将近期发布、智谱 GLM-5.2 或将发布引爆硅谷、AI日报3月5日、Fable 5 全球复活引爆核弹、Grok 4.7 行踪泄露对标 Opus 或将发布、Kimi K2.7 Code 突然发布引爆宇宙、MiniMax M3深夜引爆AI圈、OpenAI API 短暂泄露神秘模型ID、【黑鸦】AI圈诸神之战、阿里千问暗示将发 Qwen4 引爆 AI 圈、白宫插手模型发布
-- 荒诞意象：核弹、瘫坐、冷汗直流、头皮发麻、海啸、后背发凉、血洗、诸神之战、雪崩、椅子爆炸、癫痫、龙王归来、眩晕、棺材板、全员颤抖、夺舍、硅谷绞肉机、核冬天、炼化、被踢出群聊、开错生死簿
+- 高频 Token：模型、DeepSeek、OpenAI、核弹、引爆、发布、黑鸦、用户、上线、硅谷、疑似、重置、Claude、来袭、深夜、祭出、正式、Anthropic、瘫坐、Gemini、Google、智谱、API、ChatGPT
+- 领域词：AI、AI日报、AI圈、模型、引爆、发布、泄露、开源、融资、国产、芯片、Token Plan、大模型
+- 情绪词：核弹、地震、瘫坐、突发、泄露、疯狂、杀疯、沸腾、雪崩、炸裂、震撼、裂开、窒息、翻车、泄密、恐怖、重大
+- 二元短语：深夜引爆、冷汗直流、头皮发麻、后背发凉、DeepSeekHarness、眩晕瘫坐、引爆硅谷、核弹来袭、见证历史、全线突围、DeepSeek V4.1Flash、引爆AI 圈、正式发布、重磅炸弹、仿佛看到、海啸席卷、横空出世、接管世界、吓出癫痫、ClaudeCode、DeepSeek V4Pro、Gemini 4Argon、Gemini模型、核弹爆炸、狙击DeepSeek、看到椅子爆炸、龙王归来、模型发布、模型来袭、全面雪崩
+- 三元短语：深夜引爆硅谷、仿佛看到椅子爆炸、冷汗直流奥特曼、奥特曼眩晕瘫坐、达里奥冷汗直流、登基还是终极、发布Codex重置、鸽王登基还是、硅谷陷入恐慌、还是终极核弹、海啸席卷全球、阶跃Step 5Preview、接管世界倒计时、看到核弹爆炸、裂缝鸽王登基、命运转折……、模型发布Codex、深陷时空裂缝、时空裂缝鸽王、算力海啸席卷、碳基文明终结、突发DeepSeek V4.1Flash、文明终结倒计时、移交军事法庭、直流奥特曼眩晕、Codex负责人Tibo、DeepSeek视觉模型、OpenAI全线突围、！！！| AI日报0416、！！DSH负责人
+- 跨 Token 搭配：AI日报、AI圈大地震、AI圈沸腾、AI圈核弹雨来袭、智谱突然发布核弹 GLM-5.2 引爆AI圈、头皮发麻、AI圈裂开、AI圈已沸腾、AI圈炸裂、Claude Opus 4.7 与 DeepSeek 新、AI圈核弹泄露、【黑鸦】AI圈裂开、【黑鸦】Manus母公司引爆超5亿美元融资核弹、【黑鸦】OpenAI 发布 GPT-6 Cyber 网络、奥特曼眩晕瘫坐、多支团队合体引爆AI圈、风控大地震深夜引爆AI圈、华为92B开源血洗战场、华为国产纯血盘古模型2.0正式发布、深夜引爆、腾讯混元 Hy3 正式版开源血洗全球、微信官方Agent“小微”深夜引爆AI圈大地震、用户后背发凉疯狂推测GLM新模型或将近期发布、智谱 GLM-5.2 或将发布引爆硅谷、Antigravity祭出缓存核弹AI圈大地震、Fable 5 全球复活引爆核弹、Grok 4.7 行踪泄露对标 Opus 或将发布、Kimi K2.7 Code 突然发布引爆宇宙、MiniMax M3深夜引爆AI圈、OpenAI API 短暂泄露神秘模型ID
+- 荒诞意象：核弹、瘫坐、海啸、冷汗直流、头皮发麻、后背发凉、眩晕、雪崩、血洗、诸神之战、椅子爆炸、癫痫、龙王归来、棺材板、全员颤抖、夺舍、硅谷绞肉机、核冬天、炼化、被踢出群聊、开错生死簿
 
 ## 开头与结尾钩子
-- 常见开头：AI圈大地震、AI圈沸腾、见证历史、头皮发麻、突发、重磅炸弹、龙王归来、AI圈裂开、【黑鸦】AI圈裂开、大的要来了、硅谷陷入恐慌、后背发凉
-- 常见结尾：AI日报、AI日报3月5日、（但还用不到、（非官方）【B站AI创造公开赛】、【黑鸦】OpenAI 发布 GPT-6 Cybe、【黑鸦Heya】一个视频带你看完Google I、0.5元输入2元输出疯狂放水、0826、阿里云 Token Plan 大促销、奥特曼必须立刻移交军事法庭……、奥特曼眩晕瘫坐、百万程序员的斩杀线来了……
+- 常见开头：AI圈大地震、突发、见证历史、AI圈沸腾、头皮发麻、大的要来了、重磅炸弹、AI圈核弹雨来袭、AI圈裂开、【黑鸦】AI圈裂开、硅谷陷入恐慌、后背发凉
+- 常见结尾：AI日报、（非官方）【B站AI创造公开赛】、【黑鸦】OpenAI 发布 GPT-6 Cybe、【黑鸦Heya】一个视频带你看完Google I、【突发】DeepSeek-V4-Flash 正式、0.5元输入2元输出疯狂放水、0826、阿里云 Token Plan 大促销、奥特曼必须立刻移交军事法庭……、奥特曼眩晕瘫坐、并将发放手动重置、部分用户率先体验【AI 早报 2026-11-2
 
 ## 生成公式
 - {最强实体} + {突然/重磅/炸裂} + {动作}，{对手/行业} + {荒诞反应/后果}！
@@ -66,6 +66,9 @@
 - AI圈沸腾！狙击Mythos，智谱 GLM-5.2 或将发布引爆硅谷！达里奥吓出癫痫，无力瘫坐等待被处刑！| AI日报0610
 
 ## 近期标题样本
+- OpenAI 官宣 GPT-6.2 计费出错，额度消耗将大幅加速！补偿手动重置！Antigravity 重置所有用户 Gemini 额度！
+- AI圈大地震！Antigravity祭出缓存核弹AI圈大地震！Neon 实际用量还在涨，官宣开发 banked reset！
+- Codex 3.0？大的要来了？Codex 削减额度？Claude Code 前核心开发者 Thariq 转投 OpenAI？
 - ChatGPT 开始合并 Chat 和 Work，部分用户率先体验【AI 早报 2026-11-25】
 - 诸神之战！Claude Opus 5.6疑似灰度夺舍网页版，全线杀疯？字节跳动祭出AI助理小豆，邀请制公测上线！
 - 一个对人类不太友好的网盘。
@@ -75,6 +78,3 @@
 - 硅谷恐慌！智谱疑似将发 GLM 5.4 引爆 AI 圈！内测传闻纷纷！达里奥冷汗直流，奥特曼眩晕瘫坐！
 - 时代眼泪！Cursor名字或将写进历史，招牌谢幕图标独活，Grok Build 成功寄生！
 - AI圈大地震！混元AMA自曝下一代Hy：将疯狂扩大参数、Hy4-mini杀入路线图，Antigravity完成重置Gemini配额，缓存改进祭出22%增量海啸！
-- AI圈沸腾！Inkling 2 Mini 开源屠杀小参数模型，Antigravity 将重置并已优化增加用户用量，疯狂一周停不下来！
-- AI圈沸腾！Nano Banana Pro 2 被曝悄然部署 Google Cloud 并在 Google Flow 测试，GPT Image 冷汗直流！
-- AI圈炸裂！Tibo 杀疯放出 dots，Business 全员放水，ChatGPT Plus 少量开测，用户：Gork Bot 棺材板按不住了！
