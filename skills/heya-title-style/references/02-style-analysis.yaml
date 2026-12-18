@@ -6,180 +6,178 @@ nlp:
     - ner
   batchSize: 32
   failureCount: 0
-  generatedAt: 2026-12-16T21:20:42.180Z
+  generatedAt: 2026-12-18T17:50:31.319Z
 corpus:
   creator: 黑鸦
   uid: "3706929260006322"
-  totalTitles: 259
+  totalTitles: 234
   dateRange:
-    oldest: 2026-02-25
-    newest: 2026-11-21
+    oldest: 2026-03-07
+    newest: 2026-11-08
   source: UApi Bilibili proxy + HanLP REST
   length:
-    avg: 56.6
-    min: 19
+    avg: 54.6
+    min: 23
     max: 80
-    median: 57
-    p75: 66
-    p90: 75
-    over40Pct: 88.4
+    median: 55
+    p75: 64
+    p90: 73
+    over40Pct: 85.9
     distribution:
-      20字以内: 1
-      21-30字: 7
-      31-40字: 22
-      40字以上: 229
+      20字以内: 0
+      21-30字: 8
+      31-40字: 25
+      40字以上: 201
   punctuation:
-    exclamationEndPct: 28.2
-    questionEndPct: 1.2
-    averageExclamationCount: 2.22
-    averageSeparatorCount: 4.22
+    exclamationEndPct: 26.5
+    questionEndPct: 1.7
+    averageExclamationCount: 2.09
+    averageSeparatorCount: 4
     separatorUsage:
       - - ！
-        - 575
+        - 488
       - - ，
-        - 243
+        - 201
       - - "|"
-        - 154
+        - 130
       - - ？
-        - 39
-      - - ：
-        - 32
+        - 37
       - - ；
-        - 24
+        - 29
+      - - ：
+        - 28
       - - 、
-        - 23
+        - 21
       - - ｜
-        - 2
+        - 1
   clauses:
-    avg: 4.4
+    avg: 4.2
     distribution:
-      1句: 2
-      2句: 14
-      3句: 35
-      4句及以上: 208
+      1句: 3
+      2句: 16
+      3句: 43
+      4句及以上: 172
   examples:
     recent:
-      - aid: 117653935099134
-        bvid: BV1pvyhzdEiL
-        title: AI圈大地震！混元AMA自曝下一代Hy：将疯狂扩大参数、Hy4-mini杀入路线图，Antigravity完成重置Gemini配额，缓存改进祭出22%增量海啸！
-        created: 1795256942
-        createdDate: 2026-11-21
-      - aid: 117651670042345
-        bvid: BV1ZcybzgEdd
-        title: AI圈沸腾！Inkling 2 Mini 开源屠杀小参数模型，Antigravity 将重置并已优化增加用户用量，疯狂一周停不下来！
-        created: 1795222374
-        createdDate: 2026-11-21
-      - aid: 117648230845568
-        bvid: BV19JyWzXEvL
-        title: AI圈沸腾！Nano Banana Pro 2 被曝悄然部署 Google Cloud 并在 Google Flow 测试，GPT Image 冷汗直流！
-        created: 1795169807
-        createdDate: 2026-11-20
-      - aid: 117646016186358
-        bvid: BV1ZHsi6cEBJ
-        title: AI圈炸裂！Tibo 杀疯放出 dots，Business 全员放水，ChatGPT Plus 少量开测，用户：Gork Bot 棺材板按不住了！
-        created: 1795136123
-        createdDate: 2026-11-20
-      - aid: 117642711074667
-        bvid: BV1bgsh6PEtv
-        title: 疯狂！Gemini 4 Helium  或将登场？Flash Lite 回归！社区猜测炸锅：Google或开放限制？Antigravity不再独占Gemini？
-        created: 1795085522
-        createdDate: 2026-11-19
-      - aid: 117640295091148
-        bvid: BV1aEst6cEPy
-        title: 见证历史！Google 祭出 Gemini 4 Neon，编码榜登顶血洗全场，Claude 后背发凉，仿佛看到椅子爆炸！
-        created: 1795048825
-        createdDate: 2026-11-19
-      - aid: 117637107418798
-        bvid: BV1GqsS6tEH3
-        title: AI圈大地震！Gemini 4 Neon 现身 Google Cloud ！Logan 又在 Gemini ，GPT-6.2 风头被抢，Tibo 冷汗直流！
-        created: 1795000325
-        createdDate: 2026-11-18
-      - aid: 117634808941239
-        bvid: BV1KqsC6PESn
-        title: 史诗级翻车？OpenAI砸出GPT-6.2 Astra与Sol，成本砍到不足三分之一，却遭差评海啸，Sam Altman 紧急回应！
-        created: 1794965028
-        createdDate: 2026-11-18
-      - aid: 117631453562656
-        bvid: BV1d8sB6YEHD
-        title: 白嫖开闸！OpenCode的Operation GLM上线，10美元换100美元GLM 5.3，订阅者挤爆控制台，价格海啸杀疯了！
-        created: 1794913707
-        createdDate: 2026-11-17
-      - aid: 117629004088279
-        bvid: BV1dqsM6jEuC
-        title: 诸神之战前夜！Google与Anthropic同时被曝藏牌：一边是gemini-4-neon，一边是Silicon 2，AI圈炸裂，全网后背发凉！
-        created: 1794876466
-        createdDate: 2026-11-17
-      - aid: 117625665423269
-        bvid: BV1P3sP6UEMp
-        title: AI圈大地震！Qwen4-Max激活710亿参数掀桌！白嫖党欢呼！Hy4 Flash 11月30日前WorkBuddy限免，0.5元输入2元输出疯狂放水！
-        created: 1794825478
-        createdDate: 2026-11-16
-      - aid: 117623232661403
-        bvid: BV1Atsc6gEbb
-        title: AI圈裂开！从Gemini 4 Krypton疯狂改口Oxygen，同题测试Hydrogen xhigh被反超，谷歌还在发力！
-        created: 1794788344
-        createdDate: 2026-11-16
+      - aid: 117580232656622
+        bvid: BV1NgWn68ELX
+        title: AI圈大地震！OpenAI 残忍抛弃 Plus 用户？50 美元 Pro 50 档或已在路上！Sonnet 5.5 疑似偷渡最新 Opus checkpoint
+        created: 1794132402
+        createdDate: 2026-11-08
+      - aid: 117578202614540
+        bvid: BV1oA446uEuf
+        title: 密码消亡！OpenAI dots 读验证码接管用户账号！
+        created: 1794101016
+        createdDate: 2026-11-08
+      - aid: 117574729728005
+        bvid: BV1Wc4H6KEw5
+        title: AI 圈遍地哀嚎！DeepSeek 突发中断 45 分钟惊魂 ！OpenAI 付费账号封号潮再次降临！
+        created: 1794048042
+        createdDate: 2026-11-07
+      - aid: 117572515138797
+        bvid: BV17f456VEeF
+        title: 硅谷陷入恐慌，阿里千问暗示将发 Qwen4 引爆 AI 圈！Antigravity 罕见重置额度！
+        created: 1794014464
+        createdDate: 2026-11-07
+      - aid: 117569142918496
+        bvid: BV1wg4q6LE7e
+        title: 取消 5 小时限制！豆包工作震撼宣布，ChatGPT 冷汗直流，奥特曼眩晕瘫坐、达里奥后背发凉！
+        created: 1793962901
+        createdDate: 2026-11-06
+      - aid: 117566894770548
+        bvid: BV1WH4e6gEiN
+        title: 【黑鸦】OpenAI 发布 GPT-6 Cyber 网络安全模型
+        created: 1793928585
+        createdDate: 2026-11-06
+      - aid: 117563371552977
+        bvid: BV1hc486MEgh
+        title: 我把 24 年前的《哈利·波特》，塞进了浏览器
+        created: 1793881800
+        createdDate: 2026-11-05
+      - aid: 117563338066572
+        bvid: BV1QZ4b6gEzi
+        title: 【黑鸦】Gemini Omni Flash 1.2 疑似现身！Tibo 亲自回应退休传闻！
+        created: 1793874900
+        createdDate: 2026-11-05
+      - aid: 117561257626953
+        bvid: BV1Dsxf6nEAF
+        title: AI 圈变天？GPT-6.2 被曝本周五登场，Gemini 4 Flash 也藏不住了！
+        created: 1793842544
+        createdDate: 2026-11-05
+      - aid: 117558120287213
+        bvid: BV1xPx968EeS
+        title: 核弹来袭腾讯混元杀入最强开源，DeepSeek 乌镇放话加速AGI，尝试模型分级降低风险
+        created: 1793795102
+        createdDate: 2026-11-04
+      - aid: 117556878772552
+        bvid: BV1oFxX6VEqT
+        title: 终于不用为了 Claude Code，天天守着电脑了（附教程）
+        created: 1793776091
+        createdDate: 2026-11-04
+      - aid: 117555586992523
+        bvid: BV1QmxD6YESr
+        title: 硅谷陷入恐慌，腾讯混元暗示将发 Hy4 正式版引爆 AI 圈！OpenAI API 短暂泄露神秘模型ID！
+        created: 1793756057
+        createdDate: 2026-11-04
     mostEmotional:
       - 见证历史！Qwen3.7-Max深夜引爆硅谷杀疯了！35小时疯狂觉醒接管世界，Anthropic惊传全面雪崩，CEO吓出癫痫当场窒息！
-      - 小更新杀疯！Grok Bot疯狂祭出harness优化，订阅+7%，日常15%冲顶，用户仿佛瘫坐核弹上！
       - 见证历史！微信官方Agent“小微”深夜引爆AI圈大地震，张小🐲瘫坐在核弹上，仿佛看到了椅子爆炸！ | AI日报0620
-      - AI圈核弹泄露！DeepSeek 视觉模型 v4-flash-vision-exp 现身 DSH 代码！Hy4 突发上架元宝！| AI日报0820
+      - 取消 5 小时限制！豆包工作震撼宣布，ChatGPT 冷汗直流，奥特曼眩晕瘫坐、达里奥后背发凉！
       - AI 圈大地震！Gemini 永久提额 300%！Google Antigravity彻底杀疯了，吓得奥特曼当场瘫坐，行业已硝烟弥漫！|AI日报0521
       - 见证历史！月之暗面深夜引爆核弹级IPO，奥特曼吓出癫痫，杨植麟杀疯了，全球资本市场正在经历一场血腥的大屠杀……奇点已至，人类已被踢出群聊！
       - 金融圈海啸！Kimi金融核弹功能深夜引爆华尔街！Grok 4.7 行踪泄露对标 Opus 或将发布！| AI日报0917
       - 见证历史！小米玄戒三芯合体引爆芯片界大地震！黄仁勋看到 AI Cube 眩晕瘫坐，DGX Spark 或将无人问津！| AI日报0824
       - AI圈沸腾！狙击Mythos，智谱 GLM-5.2 或将发布引爆硅谷！达里奥吓出癫痫，无力瘫坐等待被处刑！| AI日报0610
       - 隐忍数月！Gemini 3.2 满血复仇，实测后背发凉、冷汗直流！奥特曼瘫坐；阿莫迪吓出癫痫 | AI日报
+      - Anthropic 全员颤抖！达里奥瘫坐椅子上！Grok 4.5 已将整个 Cursor 炼化，马斯克说马上就打到 Opus 家门口！| AI日报0628
 entities:
-  coveragePct: 98.8
+  coveragePct: 98.3
   brandsAndProducts:
     - - DeepSeek
-      - 66
+      - 58
     - - GPT
-      - 51
+      - 52
     - - OpenAI
-      - 49
+      - 45
     - - Gemini
-      - 41
+      - 32
     - - Claude
-      - 19
+      - 21
     - - Anthropic
-      - 18
-    - - Fable
-      - 17
-    - - Qwen
       - 16
-    - - 智谱
+    - - Fable
       - 15
-    - - Grok
-      - 15
-    - - MiniMax
-      - 13
+    - - 腾讯
+      - 14
     - - ChatGPT
+      - 14
+    - - Qwen
+      - 14
+    - - 智谱
       - 12
     - - Kimi
       - 12
     - - 谷歌
       - 11
-    - - 腾讯
+    - - Grok
       - 11
-    - - 阿里
+    - - MiniMax
       - 10
+    - - 阿里
+      - 9
     - - 豆包
-      - 8
+      - 7
     - - 字节
-      - 8
+      - 7
     - - Cursor
-      - 6
+      - 5
     - - 华为
       - 4
     - - 小米
-      - 3
-    - - 微软
-      - 2
+      - 4
     - - 百度
       - 1
-    - - 苹果
+    - - 微软
       - 1
     - - Meta
       - 1
@@ -188,29 +186,27 @@ entities:
     - - xAI
       - 1
   people:
-    - - OpenAI
-      - 17
     - - 奥特曼
-      - 15
+      - 14
+    - - OpenAI
+      - 13
     - - 马斯克
-      - 11
+      - 9
     - - DeepSeek
-      - 4
-    - - 谷歌
       - 3
     - - 达里奥
       - 2
+    - - 谷歌
+      - 2
     - - 黄仁勋
       - 2
-    - - 阶跃
-      - 2
     - - 梁文峰
-      - 2
-    - - 星辰
       - 2
     - - 杨植麟
       - 2
     - - 扎克伯格
+      - 2
+    - - Altman
       - 2
     - - 阿里
       - 1
@@ -218,87 +214,85 @@ entities:
       - 1
     - - 陈仓
       - 1
-    - - 谷歌云
+    - - 哈利·波特
+      - 1
+    - - 黑鸦
+      - 1
+    - - 胡润榜
+      - 1
+    - - 阶跃
+      - 1
+    - - 梁文锋
       - 1
     - - 马斯克扎克伯格
       - 1
-    - - 纳德拉
-      - 1
-    - - 纳斯达克
-      - 1
-    - - 唐杰
-      - 1
   organizations:
     - - AI日报
-      - 139
-    - - Gemini
-      - 27
+      - 115
     - - OpenAI
       - 24
-    - - "|"
+    - - Gemini
       - 22
-    - - Google
-      - 13
+    - - "|"
+      - 16
     - - 腾讯
+      - 12
+    - - 谷歌
       - 9
     - - Claude
-      - 8
+      - 9
+    - - Google
+      - 9
     - - Tibo
+      - 9
+    - - 黑鸦
       - 8
-    - - 谷歌
-      - 7
-    - - 马斯克
-      - 5
     - - DeepSeek
       - 5
-    - - 黑鸦
-      - 4
     - - 华为
       - 4
+    - - 马斯克
+      - 4
+    - - 达里奥
+      - 3
     - - AI晚报
       - 3
     - - "|AI日报"
       - 2
-    - - 白嫖党
+    - - 官宣
       - 2
-    - - 达里奥
+    - - 开源
       - 2
-    - - 马斯克官宣
+    - - 龙王
       - 2
-    - - 商汤
-      - 2
-    - - 微软
+    - - K3
       - 2
   modelVersions:
-    - - MiniMax
-      - 12
-    - - DeepSeek V4
-      - 11
-    - - Gemini 4
-      - 11
     - - GPT-5.6
       - 11
-    - - Gemini 3.5 Pro
-      - 7
+    - - MiniMax
+      - 9
+    - - DeepSeek V4
+      - 8
     - - GPT-6
-      - 7
-    - - DeepSeek-V4
-      - 6
+      - 8
     - - Fable 5
+      - 7
+    - - Gemini 4
+      - 7
+    - - Gemini 3.5 Pro
       - 6
     - - Hy4
       - 6
     - - DeepSeek V4.1
       - 5
-    - - GLM-5.3
-      - 5
-    - - K3
-      - 5
     - - GPT-5.5
       - 4
-    - - V4
+    - - K3
       - 4
-    - - Fable 5.1
+    - - DeepSeek-V4
+      - 3
+    - - GLM-5.5
       - 3
     - - GPT-6.2
       - 3
@@ -308,17 +302,15 @@ entities:
       - 3
     - - Seedance 2.0
       - 3
+    - - Step 5
+      - 3
+    - - V4
+      - 3
     - - V4.1
       - 3
-    - - Banana 2
+    - - Fable 5.1
       - 2
-    - - DeepSeek-V4-Flash-Vision-Exp
-      - 2
-    - - DeepSeek-V4-Pro
-      - 2
-    - - Fable 5.2
-      - 2
-    - - Gemini 3.1 Flash
+    - - Fable 5.5
       - 2
     - - Gemini 3.2
       - 2
@@ -326,191 +318,227 @@ entities:
       - 2
     - - Gemini 3.8 Flash
       - 2
+    - - Gemma 4
+      - 2
     - - GLM-5.2
       - 2
     - - GPT 6
       - 2
+    - - GPT-Image-2
+      - 2
+    - - Grok 4.5
+      - 2
   english:
     - - AI
-      - 270
+      - 234
     - - DeepSeek
-      - 68
+      - 60
     - - OpenAI
-      - 54
+      - 50
     - - Gemini
-      - 43
+      - 34
     - - Claude
-      - 19
+      - 21
     - - Anthropic
-      - 18
-    - - Google
-      - 18
-    - - Pro
-      - 18
-    - - Codex
       - 16
-    - - Fable
-      - 16
-    - - Flash
-      - 15
-    - - Grok
-      - 15
-    - - V4
-      - 15
-    - - API
-      - 14
-    - - Opus
-      - 14
     - - ChatGPT
+      - 15
+    - - Fable
+      - 15
+    - - Opus
+      - 15
+    - - Pro
+      - 14
+    - - Codex
       - 13
     - - GPT-5.6
       - 13
-    - - MiniMax
-      - 13
+    - - Flash
+      - 12
     - - Kimi
       - 12
-    - - Tibo
+    - - Grok
       - 11
+    - - V4
+      - 11
+    - - API
+      - 10
     - - Astra
+      - 10
+    - - Google
+      - 10
+    - - MiniMax
+      - 10
+    - - Agent
       - 9
     - - GPT
       - 9
-    - - Harness
-      - 9
     - - Mythos
       - 9
-    - - Agent
-      - 8
-    - - GLM
+    - - Tibo
+      - 9
+    - - GPT-6
       - 8
     - - Plan
       - 8
-    - - Sol
-      - 8
     - - V4.1
       - 8
-    - - GPT-6
+    - - Sonnet
       - 7
+    - - Token
+      - 7
+    - - Hy4
+      - 6
   fromNer:
     ORGANIZATION:
       - - AI日报
-        - 139
-      - - Gemini
-        - 27
+        - 115
       - - OpenAI
         - 24
-      - - "|"
+      - - Gemini
         - 22
-      - - Google
-        - 13
+      - - "|"
+        - 16
       - - 腾讯
+        - 12
+      - - 谷歌
         - 9
       - - Claude
-        - 8
+        - 9
+      - - Google
+        - 9
       - - Tibo
+        - 9
+      - - 黑鸦
         - 8
-      - - 谷歌
-        - 7
-      - - 马斯克
-        - 5
       - - DeepSeek
         - 5
-      - - 黑鸦
-        - 4
       - - 华为
         - 4
+      - - 马斯克
+        - 4
+      - - 达里奥
+        - 3
       - - AI晚报
         - 3
       - - "|AI日报"
         - 2
-      - - 白嫖党
+      - - 官宣
         - 2
-      - - 达里奥
+      - - 开源
         - 2
-      - - 马斯克官宣
+      - - 龙王
         - 2
-      - - 商汤
+      - - K3
         - 2
-      - - 微软
+    DECIMAL:
+      - - "5.5"
+        - 6
+      - - "3.5"
+        - 5
+      - - "2.0"
+        - 3
+      - - "3.2"
+        - 3
+      - - "3.8"
+        - 3
+      - - "4.8"
+        - 3
+      - - "2.5"
         - 2
-    PERCENT:
-      - - 22%
+      - - "4.7"
+        - 2
+      - - "5.1"
+        - 2
+      - - "5.6"
+        - 2
+      - - "1.2"
         - 1
-      - - 300%
+      - - 1.5T
         - 1
-      - - 7%
+      - - "2.1"
+        - 1
+      - - 2.4T
+        - 1
+      - - 2.7 万亿
+        - 1
+      - - "5.2"
+        - 1
+      - - "6.1"
+        - 1
+      - - "6.2"
+        - 1
+      - - GLM-5.2
+        - 1
+      - - K2.7
         - 1
     brand:
       - - DeepSeek
-        - 66
+        - 58
       - - GPT
-        - 51
+        - 52
       - - OpenAI
-        - 49
+        - 45
       - - Gemini
-        - 41
+        - 32
       - - Claude
-        - 19
+        - 21
       - - Anthropic
-        - 18
-      - - Fable
-        - 17
-      - - Qwen
         - 16
-      - - 智谱
+      - - Fable
         - 15
-      - - Grok
-        - 15
-      - - MiniMax
-        - 13
+      - - 腾讯
+        - 14
       - - ChatGPT
+        - 14
+      - - Qwen
+        - 14
+      - - 智谱
         - 12
       - - Kimi
         - 12
       - - 谷歌
         - 11
-      - - 腾讯
+      - - Grok
         - 11
-      - - 阿里
+      - - MiniMax
         - 10
+      - - 阿里
+        - 9
       - - 豆包
-        - 8
+        - 7
       - - 字节
-        - 8
+        - 7
       - - Cursor
-        - 6
+        - 5
       - - 华为
         - 4
     model:
-      - - MiniMax
-        - 12
-      - - DeepSeek V4
-        - 11
-      - - Gemini 4
-        - 11
       - - GPT-5.6
         - 11
-      - - Gemini 3.5 Pro
-        - 7
+      - - MiniMax
+        - 9
+      - - DeepSeek V4
+        - 8
       - - GPT-6
-        - 7
-      - - DeepSeek-V4
-        - 6
+        - 8
       - - Fable 5
+        - 7
+      - - Gemini 4
+        - 7
+      - - Gemini 3.5 Pro
         - 6
       - - Hy4
         - 6
       - - DeepSeek V4.1
         - 5
-      - - GLM-5.3
-        - 5
-      - - K3
-        - 5
       - - GPT-5.5
         - 4
-      - - V4
+      - - K3
         - 4
-      - - Fable 5.1
+      - - DeepSeek-V4
+        - 3
+      - - GLM-5.5
         - 3
       - - GPT-6.2
         - 3
@@ -520,17 +548,189 @@ entities:
         - 3
       - - Seedance 2.0
         - 3
+      - - Step 5
+        - 3
+      - - V4
+        - 3
       - - V4.1
         - 3
-    ORDINAL:
-      - - "4"
-        - 4
+    FREQUENCY:
+      - - 再次
+        - 3
+    LOCATION:
+      - - 硅谷
+        - 19
+      - - 中国
+        - 3
+      - - 月
+        - 2
+      - - "0403"
+        - 1
+      - - "0516"
+        - 1
+      - - "0606"
+        - 1
       - - "5"
+        - 1
+      - - 阿里
+        - 1
+      - - 阿里Qwen4
+        - 1
+      - - 澳洲
+        - 1
+      - - 地球
+        - 1
+      - - 东半球
+        - 1
+      - - 哈基米
+        - 1
+      - - 韩国
+        - 1
+      - - 好莱坞
+        - 1
+      - - 火星
+        - 1
+      - - 京东云
+        - 1
+      - - 马耳他
+        - 1
+      - - 美
+        - 1
+      - - 美国
+        - 1
+    PERSON:
+      - - 奥特曼
+        - 14
+      - - OpenAI
+        - 13
+      - - DeepSeek
+        - 3
+      - - 达里奥
+        - 2
+      - - 谷歌
+        - 2
+      - - 黄仁勋
+        - 2
+      - - 梁文峰
+        - 2
+      - - 马斯克
+        - 2
+      - - 杨植麟
+        - 2
+      - - Altman
+        - 2
+      - - 阿里
+        - 1
+      - - 阿里千
+        - 1
+      - - 陈仓
+        - 1
+      - - 哈利·波特
+        - 1
+      - - 黑鸦
+        - 1
+      - - 胡润榜
+        - 1
+      - - 阶跃
+        - 1
+      - - 梁文锋
+        - 1
+      - - 马斯克扎克伯格
+        - 1
+      - - 特朗普
+        - 1
+    INTEGER:
+      - - "5"
+        - 3
+      - - 三
+        - 3
+      - - 500亿
+        - 2
+      - - 百万
+        - 2
+      - - 两
+        - 2
+      - - 双
+        - 2
+      - - 四
+        - 2
+      - - "0402"
+        - 1
+      - - "0404"
+        - 1
+      - - "0422"
+        - 1
+      - - "0423"
+        - 1
+      - - "0430"
+        - 1
+      - - "0605"
+        - 1
+      - - "0611"
+        - 1
+      - - "0616"
+        - 1
+      - - "0622"
+        - 1
+      - - "0623"
+        - 1
+      - - "0629"
+        - 1
+      - - "0723"
+        - 1
+      - - "0724"
+        - 1
+    DURATION:
+      - - "24"
+        - 1
+      - - 小时
+        - 1
+    DATE:
+      - - 3月
         - 4
-      - - "2"
+      - - 4月
         - 2
-      - - "5.2"
+      - - 今日
         - 2
+      - - 明日
+        - 2
+      - - 千禧年
+        - 2
+      - - 下周
+        - 2
+      - - "0830"
+        - 1
+      - - "0831"
+        - 1
+      - - 11 月
+        - 1
+      - - 12 日
+        - 1
+      - - 12 月
+        - 1
+      - - 13日
+        - 1
+      - - 18日
+        - 1
+      - - 21日
+        - 1
+      - - 30日
+        - 1
+      - - "315"
+        - 1
+      - - 31日
+        - 1
+      - - "4.3"
+        - 1
+      - - "4.5"
+        - 1
+      - - "4.7"
+        - 1
+    ORDINAL:
+      - - "5"
+        - 5
+      - - "4"
+        - 3
       - - "| 0826"
         - 1
       - - "0519"
@@ -561,144 +761,13 @@ entities:
         - 1
       - - "0722"
         - 1
-      - - "0728"
+      - - "0901"
         - 1
-    PERSON:
-      - - OpenAI
-        - 17
-      - - 奥特曼
-        - 15
-      - - DeepSeek
-        - 4
-      - - 谷歌
-        - 3
-      - - 达里奥
-        - 2
-      - - 黄仁勋
-        - 2
-      - - 阶跃
-        - 2
-      - - 梁文峰
-        - 2
-      - - 马斯克
-        - 2
-      - - 星辰
-        - 2
-      - - 杨植麟
-        - 2
-      - - 阿里
+      - - "0903"
         - 1
-      - - 阿里千
-        - 1
-      - - 陈仓
-        - 1
-      - - 谷歌云
-        - 1
-      - - 马斯克扎克伯格
-        - 1
-      - - 纳德拉
-        - 1
-      - - 纳斯达克
-        - 1
-      - - 唐杰
-        - 1
-      - - 特朗普
-        - 1
-    FRACTION:
-      - - "5.1"
-        - 1
-      - - 三分之一
-        - 1
-    MEASURE:
-      - - "5.3"
-        - 1
-    INTEGER:
-      - - 三
-        - 3
-      - - "5"
-        - 2
-      - - 500亿
-        - 2
-      - - 百万
-        - 2
-      - - 四
-        - 2
-      - - "0422"
-        - 1
-      - - "0423"
-        - 1
-      - - "0430"
-        - 1
-      - - "0605"
-        - 1
-      - - "0611"
-        - 1
-      - - "0616"
-        - 1
-      - - "0622"
-        - 1
-      - - "0623"
-        - 1
-      - - "0629"
-        - 1
-      - - "0723"
-        - 1
-      - - "0724"
-        - 1
-      - - "0727"
-        - 1
-      - - "0729"
-        - 1
-      - - "0730"
-        - 1
-      - - "0811"
-        - 1
-    DATE:
-      - - 3月
-        - 5
-      - - 2月
-        - 2
-      - - 30日
-        - 2
-      - - 4月
-        - 2
-      - - 5日
-        - 2
-      - - 冬天
-        - 2
-      - - 明日
-        - 2
-      - - 七月
-        - 2
-      - - "0830"
-        - 1
-      - - "0831"
-        - 1
-      - - 11月
-        - 1
-      - - 13日
-        - 1
-      - - 18日
-        - 1
-      - - 21日
-        - 1
-      - - 25日
-        - 1
-      - - 27日
-        - 1
-      - - "315"
-        - 1
-      - - "4.3"
-        - 1
-      - - "4.5"
-        - 1
-      - - "4.7"
+      - - "0912"
         - 1
     MONEY:
-      - - "0.3"
-        - 1
-      - - "0.5"
-        - 1
       - - 100亿
         - 1
       - - 200亿
@@ -713,113 +782,24 @@ entities:
         - 1
       - - 800亿
         - 1
-    TIME:
-      - - 深夜
-        - 20
-      - - "0530"
-        - 1
-      - - "0812"
-        - 1
-      - - 21点
-        - 1
-      - - 黄昏
-        - 1
-      - - 今晚
-        - 1
-    LOCATION:
-      - - 硅谷
-        - 22
-      - - 中国
-        - 3
-      - - 哈基米
-        - 2
-      - - 月
-        - 2
-      - - "0516"
-        - 1
-      - - "0606"
-        - 1
-      - - "5"
-        - 1
-      - - 阿里
-        - 1
-      - - 阿里Qwen4
-        - 1
-      - - 澳洲
-        - 1
-      - - 地球
-        - 1
-      - - 东半球
-        - 1
-      - - 韩国
-        - 1
-      - - 好莱坞
-        - 1
-      - - 火星
-        - 1
-      - - 京东云
-        - 1
-      - - 马耳他
-        - 1
-      - - 美
-        - 1
-      - - 美国
-        - 1
-      - - 清北
-        - 1
-    person:
-      - - 马斯克
-        - 9
-      - - 扎克伯格
-        - 1
-    DECIMAL:
-      - - "5.5"
-        - 6
-      - - "3.5"
-        - 5
-      - - "2.0"
-        - 4
-      - - "3.2"
-        - 3
-      - - "3.8"
-        - 3
-      - - "4.8"
-        - 3
-      - - "5.1"
-        - 3
-      - - "2.5"
-        - 2
-      - - "4.7"
-        - 2
-      - - "5.2"
-        - 2
-      - - "5.6"
-        - 2
-      - - 1.5T
-        - 1
-      - - "2.1"
-        - 1
-      - - 2.4T
-        - 1
-      - - 2.7 万亿
-        - 1
-      - - "5.3"
-        - 1
-      - - "5.4"
-        - 1
-      - - "6.8"
-        - 1
-      - - GLM-5.2
-        - 1
-      - - GLM-5.3
-        - 1
-    FREQUENCY:
-      - - 再次
-        - 5
     WEIGHT:
       - - "2.0"
         - 1
       - - GPT-6.1
+        - 1
+    TIME:
+      - - 深夜
+        - 15
+      - - "0530"
+        - 1
+      - - 21点
+        - 1
+      - - 今晚
+        - 1
+    person:
+      - - 马斯克
+        - 7
+      - - 扎克伯格
         - 1
     PHONE:
       - - "0915"
@@ -860,21 +840,19 @@ entities:
         - 1
       - - "0720"
         - 1
-      - - "0810"
+      - - "0823"
         - 1
     WWW:
       - - "0603"
         - 1
       - - AI日报0708
         - 1
-      - - GLM-5.3-Flash
-        - 1
       - - M3.1
         - 1
       - - Qwen-Image-2.1
         - 1
-    DURATION:
-      - - 小时
+    FRACTION:
+      - - "5.1"
         - 1
     RATE:
       - - 2.8T
@@ -885,6 +863,9 @@ entities:
         - 1
       - - K3
         - 1
+    PERCENT:
+      - - 300%
+        - 1
     TEMPERATURE:
       - - M2.7
         - 1
@@ -893,248 +874,248 @@ entities:
 lexicon:
   highFrequency:
     - - 模型
-      - 60
-    - - OpenAI
-      - 53
-    - - DeepSeek
       - 52
+    - - OpenAI
+      - 49
+    - - DeepSeek
+      - 47
     - - 引爆
-      - 36
+      - 34
     - - 发布
       - 33
     - - 核弹
       - 29
-    - - 上线
-      - 24
+    - - 黑鸦
+      - 27
     - - 用户
-      - 23
-    - - 硅谷
-      - 22
-    - - 深夜
       - 21
-    - - 来袭
-      - 19
-    - - 正式
+    - - Claude
+      - 20
+    - - 硅谷
       - 19
     - - ……
       - 18
-    - - Anthropic
-      - 18
-    - - Claude
-      - 18
-    - - Google
-      - 18
-    - - 地震
-      - 17
-    - - 黑鸦
-      - 17
-    - - 重置
-      - 17
-    - - 奥特曼
-      - 15
-    - - 全球
-      - 15
-    - - 人类
-      - 15
-    - - 突发
-      - 15
     - - 疑似
-      - 15
-    - - Codex
-      - 15
-    - - Gemini
-      - 15
-    - - 疯狂
-      - 14
-    - - 海啸
-      - 14
-    - - 瘫坐
-      - 14
+      - 17
+    - - 正式
+      - 17
+    - - 来袭
+      - 16
+    - - 深夜
+      - 16
+    - - Anthropic
+      - 16
     - - 泄露
-      - 14
-    - - 智谱
-      - 14
-    - - 彻底
-      - 13
-    - - 开源
-      - 13
-    - - API
-      - 13
+      - 15
     - - ChatGPT
+      - 15
+    - - 奥特曼
+      - 14
+    - - 全球
+      - 14
+    - - 人类
+      - 14
+    - - 腾讯
+      - 14
+    - - 地震
       - 13
     - - 发麻
-      - 12
-    - - 全面
-      - 12
+      - 13
+    - - 上线
+      - 13
     - - 头皮
+      - 13
+    - - Codex
+      - 12
+    - - Gemini
       - 12
     - - GPT-5.6
       - 12
     - - Kimi
       - 12
+    - - 大地震
+      - 11
+    - - 谷歌
+      - 11
+    - - 官方
+      - 11
+    - - 海啸
+      - 11
+    - - 开源
+      - 11
+    - - 全面
+      - 11
+    - - 瘫坐
+      - 11
+    - - 突发
+      - 11
+    - - 智谱
+      - 11
+    - - 重置
+      - 11
   domainTerms:
     - - AI
-      - 211
+      - 183
     - - AI日报
-      - 148
+      - 123
     - - AI圈
-      - 67
+      - 53
     - - 模型
-      - 54
+      - 46
     - - 引爆
-      - 36
+      - 34
     - - 发布
-      - 32
-    - - 开源
-      - 14
+      - 30
     - - 泄露
       - 14
+    - - 开源
+      - 12
     - - 融资
       - 7
     - - 国产
-      - 4
+      - 5
     - - Token Plan
       - 4
     - - 大模型
       - 3
     - - 芯片
       - 3
-    - - 上市
-      - 1
   emotionWords:
     - - 核弹
-      - 35
+      - 36
     - - 地震
-      - 28
-    - - 瘫坐
-      - 15
-    - - 突发
-      - 15
+      - 24
     - - 泄露
       - 14
-    - - 疯狂
+    - - 瘫坐
       - 13
-    - - 杀疯
+    - - 突发
       - 11
-    - - 炸裂
-      - 9
-    - - 雪崩
-      - 8
     - - 沸腾
       - 7
-    - - 裂开
-      - 5
+    - - 杀疯
+      - 7
+    - - 雪崩
+      - 7
     - - 震撼
-      - 5
-    - - 窒息
+      - 6
+    - - 疯狂
       - 4
+    - - 炸裂
+      - 4
+    - - 裂开
+      - 3
     - - 泄密
       - 3
+    - - 窒息
+      - 3
     - - 翻车
-      - 2
+      - 1
     - - 恐怖
       - 1
     - - 重大
       - 1
-  stopWordsFiltered: 275
+  stopWordsFiltered: 233
 phrases:
   bigrams:
     - - 深夜引爆
-      - 17
+      - 14
     - - 头皮发麻
-      - 12
+      - 13
     - - 重磅炸弹
-      - 9
-    - - 见证历史
       - 8
-    - - DeepSeekHarness
-      - 8
-    - - 后背发凉
-      - 7
-    - - 冷汗直流
+    - - 核弹来袭
       - 7
     - - 全线突围
       - 7
-    - - 引爆硅谷
+    - - 正式发布
       - 7
+    - - 见证历史
+      - 6
     - - 吓出癫痫
       - 6
-    - - 正式发布
-      - 6
-    - - 核弹来袭
-      - 5
     - - 横空出世
       - 5
-    - - 仿佛看到
-      - 4
+    - - 后背发凉
+      - 5
+    - - 冷汗直流
+      - 5
+    - - 腾讯混元
+      - 5
+    - - 眩晕瘫坐
+      - 5
+    - - 引爆硅谷
+      - 5
     - - 海啸席卷
       - 4
     - - 接管世界
       - 4
-    - - 命运转折
+    - - 龙王归来
       - 4
-    - - 系列模型
+    - - 命运转折
       - 4
     - - 陷入瘫痪
       - 4
-    - - 眩晕瘫坐
+    - - 引爆AI 圈
       - 4
     - - 载入史册
       - 4
+    - - ClaudeCode
+      - 4
     - - DeepSeek V4.1Flash
       - 4
-    - - DeepSeek V4Pro
+    - - DeepSeekHarness
       - 4
-    - - Gemini模型
+    - - Gemini 4Argon
       - 4
-    - - 灰度测试
+    - - 仿佛看到
       - 3
-    - - 狙击DeepSeek
-      - 3
-    - - 看到椅子爆炸
-      - 3
-    - - 龙王归来
+    - - 核弹爆炸
       - 3
     - - 模型发布
+      - 3
+    - - 模型来袭
       - 3
     - - 全面雪崩
       - 3
   trigrams:
     - - 深夜引爆硅谷
-      - 4
-    - - 仿佛看到椅子爆炸
       - 3
     - - 陷入瘫痪……
       - 3
     - - 彻底引爆载入
       - 2
-    - - 登基还是终极
+    - - 仿佛看到椅子爆炸
       - 2
-    - - 发布Codex重置
-      - 2
-    - - 鸽王登基还是
-      - 2
-    - - 还是终极核弹
+    - - 硅谷陷入恐慌
       - 2
     - - 海啸席卷全球
       - 2
+    - - 鉴定一下网络
+      - 2
+    - - 阶跃Step 5Preview
+      - 2
     - - 接管世界倒计时
       - 2
-    - - 裂缝鸽王登基
+    - - 看到核弹爆炸
+      - 2
+    - - 冷汗直流奥特曼
       - 2
     - - 命运转折……
-      - 2
-    - - 模型发布Codex
       - 2
     - - 人类命运转折
       - 2
     - - 人类踢出群聊
       - 2
-    - - 深陷时空裂缝
-      - 2
-    - - 时空裂缝鸽王
+    - - 双重核弹来袭
       - 2
     - - 算力海啸席卷
+      - 2
+    - - 碳基文明终结
+      - 2
+    - - 文明终结倒计时
+      - 2
+    - - 一下网络热门
       - 2
     - - 移交军事法庭
       - 2
@@ -1142,13 +1123,7 @@ phrases:
       - 2
     - - 载入史册！！！
       - 2
-    - - Codex负责人Tibo
-      - 2
-    - - DeepSeek视觉模型
-      - 2
     - - OpenAI全线突围
-      - 2
-    - - Qwen 3.5系列模型
       - 2
     - - ！！！| AI日报0416
       - 1
@@ -1160,34 +1135,36 @@ phrases:
       - 1
     - - "|AI圈大事记0502"
       - 1
+    - - 0915版本围剿
+      - 1
+    - - 1.5T巨兽 V9基模
+      - 1
   crossToken:
     - - AI日报
       - 40
     - - AI圈大地震
-      - 32
-    - - AI圈核弹雨来袭
-      - 9
+      - 22
     - - 头皮发麻
       - 7
     - - 智谱突然发布核弹 GLM-5.2 引爆AI圈
       - 7
     - - AI圈沸腾
       - 6
-    - - AI圈裂开
+    - - AI圈核弹雨来袭
       - 6
     - - AI圈已沸腾
-      - 6
-    - - AI圈炸裂
       - 6
     - - Claude Opus 4.7 与 DeepSeek 新
       - 6
     - - 谷歌开源模型 Gemma 4 即将发布
       - 5
-    - - AI圈核弹泄露
-      - 5
+    - - 【黑鸦】AI圈大地震
+      - 4
     - - 【黑鸦】AI圈裂开
       - 4
     - - 【黑鸦】Manus母公司引爆超5亿美元融资核弹
+      - 4
+    - - 【黑鸦】OpenAI 发布 GPT-6 Cyber 网络
       - 4
     - - 风控大地震深夜引爆AI圈
       - 4
@@ -1195,15 +1172,13 @@ phrases:
       - 4
     - - 华为国产纯血盘古模型2.0正式发布
       - 4
+    - - 或将发布
+      - 4
     - - 腾讯混元 Hy3 正式版开源血洗全球
       - 4
     - - 微信官方Agent“小微”深夜引爆AI圈大地震
       - 4
-    - - 用户后背发凉疯狂推测GLM新模型或将近期发布
-      - 4
     - - 智谱 GLM-5.2 或将发布引爆硅谷
-      - 4
-    - - AI日报3月5日
       - 4
     - - DeepSeek V4 与OpenAI代号“Spud”双
       - 4
@@ -1215,6 +1190,10 @@ phrases:
       - 4
     - - MiniMax M3深夜引爆AI圈
       - 4
+    - - OpenAI API 短暂泄露神秘模型ID
+      - 4
+    - - 【黑鸦】AI圈诸神之战
+      - 3
     - - 阿里千问暗示将发 Qwen4 引爆 AI 圈
       - 3
     - - 白宫插手模型发布
@@ -1222,108 +1201,108 @@ phrases:
     - - 大模型诸神之战
       - 3
   openingHooks:
-    - - AI圈大地震
-      - 11
-    - - 见证历史
-      - 7
-    - - 突发
-      - 7
     - - 重磅炸弹
       - 6
+    - - AI圈大地震
+      - 6
+    - - 见证历史
+      - 5
     - - 头皮发麻
       - 5
+    - - 突发
+      - 5
+    - - 大的要来了
+      - 3
+    - - 龙王归来
+      - 3
     - - AI圈沸腾
       - 3
-    - - AI圈核弹雨来袭
-      - 3
-    - - AI圈裂开
-      - 3
+    - - 【黑鸦】AI圈大地震
+      - 2
     - - 【黑鸦】AI圈裂开
       - 2
-    - - 大的要来了
+    - - 硅谷陷入恐慌
       - 2
     - - 后背发凉
-      - 2
-    - - 快讯
       - 2
   endingHooks:
     - - AI日报
       - 20
     - - 战啊……
       - 2
-    - - AI日报3月5日
-      - 2
-    - - 【突发】DeepSeek-V4-Flash 正式
+    - - （但还用不到
       - 1
-    - - 0.5元输入2元输出疯狂放水
+    - - （非官方）【B站AI创造公开赛】
+      - 1
+    - - 【黑鸦】OpenAI 发布 GPT-6 Cybe
+      - 1
+    - - 【黑鸦Heya】一个视频带你看完Google I
       - 1
     - - "0826"
-      - 1
-    - - 阿里云 Token Plan 大促销
       - 1
     - - 奥特曼必须立刻移交军事法庭……
       - 1
     - - 百万程序员的斩杀线来了……
       - 1
-    - - 达里奥吓到冷汗直流
+    - - 并将发放手动重置
       - 1
-    - - 独立App空降突袭
+    - - 尝试模型分级降低风险
       - 1
-    - - 额度恢复前还能不能聊
+    - - 达里奥后背发凉
       - 1
   imagery:
     - - 核弹
-      - 35
-    - - 海啸
-      - 15
+      - 36
     - - 瘫坐
-      - 15
+      - 13
     - - 头皮发麻
+      - 13
+    - - 海啸
       - 12
-    - - 冷汗直流
-      - 8
     - - 雪崩
-      - 8
-    - - 后背发凉
-      - 7
-    - - 血洗
       - 7
     - - 癫痫
       - 6
-    - - 眩晕
+    - - 冷汗直流
+      - 6
+    - - 后背发凉
       - 5
     - - 龙王归来
-      - 4
-    - - 椅子爆炸
-      - 4
+      - 5
+    - - 眩晕
+      - 5
+    - - 血洗
+      - 5
     - - 诸神之战
       - 4
-    - - 棺材板
-      - 3
-    - - 全员颤抖
+    - - 椅子爆炸
       - 3
     - - 被踢出群聊
       - 2
-    - - 硅谷绞肉机
-      - 2
-    - - 核冬天
-      - 2
-    - - 炼化
+    - - 棺材板
       - 2
     - - 夺舍
       - 1
+    - - 硅谷绞肉机
+      - 1
+    - - 核冬天
+      - 1
     - - 开错生死簿
       - 1
+    - - 炼化
+      - 1
+    - - 全员颤抖
+      - 1
 rhetoric:
-  questionPct: 13.1
-  exclamationPct: 93.1
-  contrastPct: 6.9
-  roundupPct: 59.8
-  namedEntityPct: 98.5
+  questionPct: 13.7
+  exclamationPct: 88.5
+  contrastPct: 6
+  roundupPct: 55.6
+  namedEntityPct: 97.9
   signals:
     daily:
-      count: 155
-      pct: 59.8
+      count: 130
+      pct: 55.6
       examples:
         - 路透社：DeepSeek本周将向联合国安理会介绍人工智能风险 | AI晚报0923
         - AI战争全面爆发！阿里Qwen4钢铁洪流蓄势待发，DeepSeek锁定华为芯片训2T模型吓哭黄仁勋！| AI日报0922
@@ -1331,50 +1310,50 @@ rhetoric:
         - 阶跃 Step 5 Preview 深夜引爆硅谷，600B恐怖巨兽降临！今晚21点超级海啸来袭！Qwen-Image-2.1开源大地震！| AI日报0920
         - 良心核弹！智谱免费替全国程序员备份全量代码仓库！疑似GLM-5.5觉醒入侵ZCode帮助用户审查代码！| AI日报0918
     emotion_burst:
-      count: 243
-      pct: 93.8
+      count: 212
+      pct: 90.6
       examples:
-        - AI圈大地震！混元AMA自曝下一代Hy：将疯狂扩大参数、Hy4-mini杀入路线图，Antigravity完成重置Gemini配额，缓存改进祭出22%增量海啸！
-        - AI圈沸腾！Inkling 2 Mini 开源屠杀小参数模型，Antigravity 将重置并已优化增加用户用量，疯狂一周停不下来！
-        - AI圈沸腾！Nano Banana Pro 2 被曝悄然部署 Google Cloud 并在 Google Flow 测试，GPT Image 冷汗直流！
-        - AI圈炸裂！Tibo 杀疯放出 dots，Business 全员放水，ChatGPT Plus 少量开测，用户：Gork Bot 棺材板按不住了！
-        - 疯狂！Gemini 4 Helium  或将登场？Flash Lite 回归！社区猜测炸锅：Google或开放限制？Antigravity不再独占Gemini？
+        - AI圈大地震！OpenAI 残忍抛弃 Plus 用户？50 美元 Pro 50 档或已在路上！Sonnet 5.5 疑似偷渡最新 Opus checkpoint
+        - 密码消亡！OpenAI dots 读验证码接管用户账号！
+        - AI 圈遍地哀嚎！DeepSeek 突发中断 45 分钟惊魂 ！OpenAI 付费账号封号潮再次降临！
+        - 硅谷陷入恐慌，阿里千问暗示将发 Qwen4 引爆 AI 圈！Antigravity 罕见重置额度！
+        - 取消 5 小时限制！豆包工作震撼宣布，ChatGPT 冷汗直流，奥特曼眩晕瘫坐、达里奥后背发凉！
     multi_event:
-      count: 78
-      pct: 30.1
+      count: 67
+      pct: 28.6
       examples:
-        - AI圈大地震！混元AMA自曝下一代Hy：将疯狂扩大参数、Hy4-mini杀入路线图，Antigravity完成重置Gemini配额，缓存改进祭出22%增量海啸！
-        - AI圈沸腾！Inkling 2 Mini 开源屠杀小参数模型，Antigravity 将重置并已优化增加用户用量，疯狂一周停不下来！
-        - AI圈炸裂！Tibo 杀疯放出 dots，Business 全员放水，ChatGPT Plus 少量开测，用户：Gork Bot 棺材板按不住了！
-        - 见证历史！Google 祭出 Gemini 4 Neon，编码榜登顶血洗全场，Claude 后背发凉，仿佛看到椅子爆炸！
-        - AI圈大地震！Gemini 4 Neon 现身 Google Cloud ！Logan 又在 Gemini ，GPT-6.2 风头被抢，Tibo 冷汗直流！
+        - 取消 5 小时限制！豆包工作震撼宣布，ChatGPT 冷汗直流，奥特曼眩晕瘫坐、达里奥后背发凉！
+        - 核弹来袭腾讯混元杀入最强开源，DeepSeek 乌镇放话加速AGI，尝试模型分级降低风险
+        - 【黑鸦】双巨头苏醒！腾讯混元 Hy4 即将发布；Qwen 4 传出下周推出，国产模型双核弹逼近，椅子都要炸了！
+        - 【黑鸦】AI圈大地震！ChatGPT 疑似露出内部模型菜单，两个神秘条目引爆猜想，用户头皮发麻！
+        - 【黑鸦】AI圈诸神之战！Fable 5.5被曝本周登场；OpenAI加紧安全准备正欲推出 GPT 6.1 Astra！
     number_hook:
-      count: 225
-      pct: 86.9
+      count: 194
+      pct: 82.9
       examples:
-        - AI圈大地震！混元AMA自曝下一代Hy：将疯狂扩大参数、Hy4-mini杀入路线图，Antigravity完成重置Gemini配额，缓存改进祭出22%增量海啸！
-        - AI圈沸腾！Inkling 2 Mini 开源屠杀小参数模型，Antigravity 将重置并已优化增加用户用量，疯狂一周停不下来！
-        - AI圈沸腾！Nano Banana Pro 2 被曝悄然部署 Google Cloud 并在 Google Flow 测试，GPT Image 冷汗直流！
-        - 疯狂！Gemini 4 Helium  或将登场？Flash Lite 回归！社区猜测炸锅：Google或开放限制？Antigravity不再独占Gemini？
-        - 见证历史！Google 祭出 Gemini 4 Neon，编码榜登顶血洗全场，Claude 后背发凉，仿佛看到椅子爆炸！
+        - AI圈大地震！OpenAI 残忍抛弃 Plus 用户？50 美元 Pro 50 档或已在路上！Sonnet 5.5 疑似偷渡最新 Opus checkpoint
+        - AI 圈遍地哀嚎！DeepSeek 突发中断 45 分钟惊魂 ！OpenAI 付费账号封号潮再次降临！
+        - 硅谷陷入恐慌，阿里千问暗示将发 Qwen4 引爆 AI 圈！Antigravity 罕见重置额度！
+        - 取消 5 小时限制！豆包工作震撼宣布，ChatGPT 冷汗直流，奥特曼眩晕瘫坐、达里奥后背发凉！
+        - 【黑鸦】OpenAI 发布 GPT-6 Cyber 网络安全模型
     contrast:
-      count: 18
-      pct: 6.9
+      count: 14
+      pct: 6
       examples:
-        - 史诗级翻车？OpenAI砸出GPT-6.2 Astra与Sol，成本砍到不足三分之一，却遭差评海啸，Sam Altman 紧急回应！
         - 【黑鸦】AI订阅大战杀疯了！谷歌接入Claude双5.5斩杀学生会员，Xpass计划把Grok、Cursor炼成全家桶，四档价格炸裂、看得人头皮发麻！
         - AI 终局决战！Claude Opus 5.5 核弹空降狙击 GPT-6 Sol，OpenAI 或彻底溃败！| AI日报0921
         - AI圈核弹雨来袭！Gemini 3.8 Flash 或已上线！OpenAI Astra 未发却引发硅谷恐慌！Grok 4.7 将于十天后发布！| AI晚报090
-        - 惊为天人！Grok 发布 image 2.0 模型，与 GPT 展开巅峰对决！ | AI日报0808
+        - 龙王归来！Gemini 或新版 Pro Flash 齐上阵挑战 Fable ！DeepSeek 再遇服务中断惹人遐想！| AI日报0702
+        - 正式宣战！OpenAI亮出底牌 GPT-5.6 前端能力或将大幅提升！千问或将祭出 Qwen3.8 Max 狙击 GPT-5.6！| AI日报0621
     absurd_imagery:
-      count: 105
-      pct: 40.5
+      count: 92
+      pct: 39.3
       examples:
-        - AI圈大地震！混元AMA自曝下一代Hy：将疯狂扩大参数、Hy4-mini杀入路线图，Antigravity完成重置Gemini配额，缓存改进祭出22%增量海啸！
-        - AI圈沸腾！Nano Banana Pro 2 被曝悄然部署 Google Cloud 并在 Google Flow 测试，GPT Image 冷汗直流！
-        - AI圈炸裂！Tibo 杀疯放出 dots，Business 全员放水，ChatGPT Plus 少量开测，用户：Gork Bot 棺材板按不住了！
-        - 见证历史！Google 祭出 Gemini 4 Neon，编码榜登顶血洗全场，Claude 后背发凉，仿佛看到椅子爆炸！
-        - AI圈大地震！Gemini 4 Neon 现身 Google Cloud ！Logan 又在 Gemini ，GPT-6.2 风头被抢，Tibo 冷汗直流！
+        - 取消 5 小时限制！豆包工作震撼宣布，ChatGPT 冷汗直流，奥特曼眩晕瘫坐、达里奥后背发凉！
+        - 核弹来袭腾讯混元杀入最强开源，DeepSeek 乌镇放话加速AGI，尝试模型分级降低风险
+        - GLM-5.5又有新消息！DeepSeek祭出超级Agent研究原型，开发者看得冷汗直流！
+        - 【未经证实】Claude Fable 5 权重分片挂牌出售？达里奥冷汗直流！亚马逊云S3存储桶疑似致Fable 5裸奔！
+        - 核弹爆炸！DSH-Go终于公测！DSH最好用的APP ？！（非官方）【B站AI创造公开赛】
 generation:
   recommendedFormulas:
     - "{最强实体} + {突然/重磅/炸裂} + {动作}，{对手/行业} + {荒诞反应/后果}！"
@@ -1384,112 +1363,112 @@ generation:
   vocabulary:
     emotion:
       - - 核弹
-        - 35
+        - 36
       - - 地震
-        - 28
-      - - 瘫坐
-        - 15
-      - - 突发
-        - 15
+        - 24
       - - 泄露
         - 14
-      - - 疯狂
+      - - 瘫坐
         - 13
-      - - 杀疯
+      - - 突发
         - 11
-      - - 炸裂
-        - 9
-      - - 雪崩
-        - 8
       - - 沸腾
         - 7
-      - - 裂开
-        - 5
+      - - 杀疯
+        - 7
+      - - 雪崩
+        - 7
       - - 震撼
-        - 5
-      - - 窒息
+        - 6
+      - - 疯狂
         - 4
+      - - 炸裂
+        - 4
+      - - 裂开
+        - 3
       - - 泄密
         - 3
+      - - 窒息
+        - 3
       - - 翻车
-        - 2
+        - 1
       - - 恐怖
         - 1
       - - 重大
         - 1
     imagery:
       - - 核弹
-        - 35
-      - - 海啸
-        - 15
+        - 36
       - - 瘫坐
-        - 15
+        - 13
       - - 头皮发麻
+        - 13
+      - - 海啸
         - 12
-      - - 冷汗直流
-        - 8
       - - 雪崩
-        - 8
-      - - 后背发凉
-        - 7
-      - - 血洗
         - 7
       - - 癫痫
         - 6
-      - - 眩晕
+      - - 冷汗直流
+        - 6
+      - - 后背发凉
         - 5
       - - 龙王归来
-        - 4
-      - - 椅子爆炸
-        - 4
+        - 5
+      - - 眩晕
+        - 5
+      - - 血洗
+        - 5
       - - 诸神之战
         - 4
-      - - 棺材板
-        - 3
-      - - 全员颤抖
+      - - 椅子爆炸
         - 3
       - - 被踢出群聊
         - 2
-      - - 硅谷绞肉机
-        - 2
-      - - 核冬天
-        - 2
-      - - 炼化
+      - - 棺材板
         - 2
       - - 夺舍
         - 1
+      - - 硅谷绞肉机
+        - 1
+      - - 核冬天
+        - 1
       - - 开错生死簿
+        - 1
+      - - 炼化
+        - 1
+      - - 全员颤抖
         - 1
     actions:
       - - 引爆
-        - 36
+        - 34
       - - 发布
-        - 32
+        - 30
       - - 上线
-        - 25
-      - - 开源
         - 14
       - - 泄露
         - 14
+      - - 开源
+        - 12
       - - 祭出
-        - 10
-      - - 狙击
         - 8
       - - 全线突围
         - 7
+      - - 狙击
+        - 6
       - - 血洗
-        - 7
+        - 5
       - - 接管世界
         - 4
-      - - 炼化
+      - - 封杀
         - 2
       - - 全面收网
         - 2
       - - 夺舍
         - 1
-      - - 封杀
-        - 1
       - - 复活
+        - 1
+      - - 炼化
         - 1
       - - 收编
         - 1
@@ -1516,53 +1495,53 @@ generation:
         - 1
     entities:
       - - AI日报
-        - 139
+        - 115
       - - OpenAI
-        - 90
+        - 82
       - - DeepSeek
-        - 75
+        - 66
       - - Gemini
-        - 68
+        - 54
       - - GPT
-        - 51
+        - 52
       - - Claude
-        - 27
-      - - MiniMax
-        - 25
-      - - "|"
-        - 22
-      - - 谷歌
-        - 21
+        - 30
       - - 腾讯
-        - 20
+        - 26
+      - - 谷歌
+        - 22
+      - - MiniMax
+        - 19
+      - - "|"
+        - 16
       - - Anthropic
-        - 18
+        - 16
       - - Fable
-        - 17
-      - - 马斯克
-        - 16
-      - - Qwen
-        - 16
+        - 15
       - - 奥特曼
-        - 15
-      - - 智谱
-        - 15
-      - - Grok
-        - 15
-      - - Google
-        - 13
+        - 14
       - - ChatGPT
+        - 14
+      - - Qwen
+        - 14
+      - - 马斯克
+        - 13
+      - - 智谱
         - 12
       - - Kimi
         - 12
-      - - 阿里
-        - 11
-      - - DeepSeek V4
-        - 11
-      - - Gemini 4
-        - 11
       - - GPT-5.6
         - 11
+      - - Grok
+        - 11
+      - - 阿里
+        - 10
+      - - 黑鸦
+        - 9
+      - - Google
+        - 9
+      - - Tibo
+        - 9
   representativeTitles:
     - 见证历史！Qwen3.7-Max深夜引爆硅谷杀疯了！35小时疯狂觉醒接管世界，Anthropic惊传全面雪崩，CEO吓出癫痫当场窒息！
     - 见证历史！Qwen3.7-Max深夜引爆硅谷杀疯了！35小时疯狂觉醒接管世界，Anthropic惊传全面雪崩，CEO吓出癫痫当场窒息！
